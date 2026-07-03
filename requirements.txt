@@ -1,0 +1,14 @@
+# Core demo runs with the standard library only (offline LLM backend).
+# The packages below are optional, for the real backends and the API.
+
+# --- optional: real LLM backends ---
+anthropic>=0.39.0
+openai>=1.40.0
+
+# --- optional: REST API ---
+fastapi>=0.110.0
+uvicorn>=0.29.0
+pydantic>=2.0.0
+
+# --- dev / test ---
+pytest>=8.0.0
